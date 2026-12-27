@@ -1,0 +1,12 @@
+{
+  "name": "ai-ugc-ad-tools",
+  "description": "Skills for planning AI UGC video ads.",
+  "owner": { "name": "AI UGC Ad Creative Director" },
+  "plugins": [
+    {
+      "name": "ai-ugc-ad-creative-director",
+      "source": "./",
+      "description": "Plans creator-style UGC video ads for apps, SaaS and other digital products, from product research to a finished production plan."
+    }
+  ]
+}
